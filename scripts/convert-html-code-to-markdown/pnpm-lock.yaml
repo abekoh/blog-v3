@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       glob:
-        specifier: 14.0.8
-        version: 14.0.8
+        specifier: 14.0.9
+        version: 14.0.9
       he:
         specifier: 2.0.0
         version: 2.0.0
@@ -28,8 +28,8 @@ packages:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
 
-  glob@14.0.8:
-    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
+  glob@14.0.9:
+    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
   he@2.0.0:
@@ -63,7 +63,7 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
-  glob@14.0.8:
+  glob@14.0.9:
     dependencies:
       minimatch: 11.0.8
       minipass: 7.1.3
