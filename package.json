@@ -20,7 +20,7 @@
 		"@astrojs/rss": "4.0.20",
 		"@astrojs/sitemap": "3.7.8",
 		"@tailwindcss/vite": "4.3.5",
-		"astro": "7.5.1",
+		"astro": "7.5.2",
 		"dayjs": "1.11.23",
 		"github-slugger": "2.0.0",
 		"marked": "18.4.2",
