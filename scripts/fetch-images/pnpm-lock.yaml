@@ -12,8 +12,8 @@ importers:
         specifier: 1.23.0
         version: 1.23.0(debug@4.4.3)
       glob:
-        specifier: 15.0.14
-        version: 15.0.14
+        specifier: 15.0.15
+        version: 15.0.15
       he:
         specifier: 2.0.0
         version: 2.0.0
@@ -106,8 +106,8 @@ packages:
     resolution: {integrity: sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==}
     engines: {node: '>= 0.4'}
 
-  glob@15.0.14:
-    resolution: {integrity: sha512-JkjkvDiWnQ5FkEJrS8ttopgKak3MZMshiBVQBEEiisSdiw1bcE8rGmAz/WkfLXNU9XljJwpWyqvZQIlyg5YTgw==}
+  glob@15.0.15:
+    resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
     engines: {node: 20 || >=22}
 
   gopd@1.2.0:
@@ -253,7 +253,7 @@ snapshots:
       dunder-proto: 1.0.1
       es-object-atoms: 1.1.2
 
-  glob@15.0.14:
+  glob@15.0.15:
     dependencies:
       minimatch: 11.0.31
       path-scurry: 4.1.8
